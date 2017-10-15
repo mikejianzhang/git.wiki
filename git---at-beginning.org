@@ -1,6 +1,0 @@
-Overview – Version Control and Git
-Basic Concepts
-Install & Configure
-Git Local
-Git Remote
-Git Query
